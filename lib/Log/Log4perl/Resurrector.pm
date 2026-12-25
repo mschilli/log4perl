@@ -33,7 +33,7 @@ sub resurrector_fh {
     my($tmp_fh, $tmpfile) = tempfile( UNLINK => 1 );
     print "Opened tmpfile $tmpfile\n" if INTERNAL_DEBUG;
 
-    $text =~ s/^\s*###l4p//mg;
+    $text =~ s/^[ \t]*###l4p//mg;
 
     print "Text=[$text]\n" if INTERNAL_DEBUG;
 
